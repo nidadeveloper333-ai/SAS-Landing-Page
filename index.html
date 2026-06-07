@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitepace - SaaS Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+        /* Figma Exact Color Schemes */
+        .bg-whitepace-dark { background-color: #043873; }
+        .bg-whitepace-blue { background-color: #4F9CF9; }
+        .bg-whitepace-light-blue { background-color: #C4DEFD; }
+        .text-whitepace-yellow { color: #FFE492; }
+        
+        /* Custom Button Classes */
+        .btn-whitepace-yellow { 
+            background-color: #FFE492; 
+            color: #043873; 
+            border: none;
+            transition: all 0.2s ease-in-out;
+        }
+        .btn-whitepace-yellow:hover { 
+            background-color: #ffd86b; 
+            color: #043873; 
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-whitepace-dark py-3 sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold fs-3 text-white m-0" href="#" style="letter-spacing: -0.5px;">
+                <svg class="me-2" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="6" fill="#4F9CF9"/>
+                    <path d="M9 10H23M9 16H23M9 22H17" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                whitepace
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-4 py-3 py-lg-0">
+                    <li class="nav-item"><a class="nav-link text-white dropdown-toggle" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link text-white dropdown-toggle" href="#solutions">Solutions</a></li>
+                    <li class="nav-item"><a class="nav-link text-white dropdown-toggle" href="#resources">Resources</a></li>
+                    <li class="nav-item"><a class="nav-link text-white dropdown-toggle" href="#pricing">Pricing</a></li>
+                    <li class="nav-item ms-lg-4">
+                        <a href="#" class="btn btn-whitepace-yellow fw-semibold px-4 py-2">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="btn btn-primary bg-whitepace-blue border-0 px-4 py-2 fw-semibold">
+                            Try Whitepace free <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-whitepace-dark text-white py-5 d-flex align-items-center" style="min-height: 80vh;">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-4 fw-bold mb-4 lh-sm">Get More Done with whitepace</h1>
+                    <p class="lead mb-5 text-white-50 fs-5">Project management software that tracks your plans, progress, milestones, and tasks in one centralized workspace.</p>
+                    <a href="#" class="btn btn-primary bg-whitepace-blue border-0 btn-lg px-4 py-3 fs-6 fw-semibold">
+                        Try Whitepace free <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-whitepace-light-blue rounded-2 shadow-sm d-flex justify-content-center align-items-center" style="height: 400px; min-width: 100%;">
+                        <i class="bi bi-image text-white display-1"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-5 my-5">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h2 class="display-5 fw-bold mb-4 text-dark">Project Management</h2>
+                    <p class="text-muted mb-4 fs-5">Images, videos, PDFs and audio files are supported. Create templates to track time, manage sprints, and build workflows tailored exclusively to your execution style.</p>
+                    <a href="#" class="btn btn-primary bg-whitepace-blue border-0 px-4 py-2.5 mt-3 fw-medium">
+                        Get Started <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-whitepace-light-blue rounded-2 d-flex justify-content-center align-items-center" style="height: 380px;">
+                        <i class="bi bi-kanban text-white display-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solutions" class="py-5 bg-whitepace-dark text-white">
+        <div class="container py-5">
+            <div class="row align-items-center g-5 flex-row-reverse">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h2 class="display-5 fw-bold mb-4">Use as Extension</h2>
+                    <p class="text-white-50 mb-4 fs-5">Customize your workflow layout precisely how you need it. Sync seamlessly with Chrome, Firefox, or Safari extensions to capture ideas without switching tabs.</p>
+                    <a href="#" class="btn btn-primary bg-whitepace-blue border-0 px-4 py-2.5 mt-3 fw-medium">
+                        Let's Go <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-whitepace-light-blue rounded-2 d-flex justify-content-center align-items-center" style="height: 380px;">
+                        <i class="bi bi-plugin text-white display-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-5 my-5">
+        <div class="container py-5">
+            <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+                <h2 class="display-5 fw-bold text-dark mb-3">Choose Your Plan</h2>
+                <p class="text-muted fs-5">Pick a structural tier that completely supports your team scaling requirements.</p>
+            </div>
+            
+            <div class="row g-4 align-items-stretch mt-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border p-4 shadow-sm rounded-4">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold mb-3 text-dark">Free</h4>
+                            <h2 class="fw-bold mb-3 text-dark">$0 <span class="fs-6 text-muted fw-normal">/ month</span></h2>
+                            <p class="text-muted small mb-4">Capture ideas and find them quickly</p>
+                            <ul class="list-unstyled mb-5 d-flex flex-column gap-3 text-secondary">
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> Sync up to 2 devices</li>
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> 50 MB maximum file upload</li>
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> 10 MB monthly note uploads</li>
+                            </ul>
+                            <button class="btn btn-outline-dark w-100 py-2.5 mt-auto fw-semibold">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 bg-whitepace-dark text-white p-4 shadow-lg rounded-4 border-0">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold mb-3">Personal</h4>
+                            <h2 class="fw-bold text-whitepace-yellow mb-3">$11.99 <span class="fs-6 text-white-50 fw-normal">/ month</span></h2>
+                            <p class="text-white-50 small mb-4">Keep your organized notes accessible</p>
+                            <ul class="list-unstyled mb-5 d-flex flex-column gap-3">
+                                <li><i class="bi bi-check2 text-whitepace-blue me-2 fw-bold"></i> Sync unlimited devices</li>
+                                <li><i class="bi bi-check2 text-whitepace-blue me-2 fw-bold"></i> 10 GB maximum file upload</li>
+                                <li><i class="bi bi-check2 text-whitepace-blue me-2 fw-bold"></i> Customized dashboard widgets</li>
+                            </ul>
+                            <button class="btn btn-primary bg-whitepace-blue border-0 w-100 py-2.5 mt-auto fw-semibold">Try for free</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border p-4 shadow-sm rounded-4">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="fw-bold mb-3 text-dark">Organization</h4>
+                            <h2 class="fw-bold mb-3 text-dark">$49.99 <span class="fs-6 text-muted fw-normal">/ month</span></h2>
+                            <p class="text-muted small mb-4">Connect teams with central setups</p>
+                            <ul class="list-unstyled mb-5 d-flex flex-column gap-3 text-secondary">
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> Entire team access tokens</li>
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> 100 GB maximum file upload</li>
+                                <li><i class="bi bi-check2 text-dark me-2 fw-bold"></i> 24/7 Premium Support tier</li>
+                            </ul>
+                            <button class="btn btn-outline-dark w-100 py-2.5 mt-auto fw-semibold">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-whitepace-dark text-white py-5 text-center">
+        <div class="container py-5">
+            <h2 class="display-4 fw-bold mb-3">Try Whitepace Today</h2>
+            <p class="text-white-50 mb-5 max-w-md mx-auto fs-5">Get started for free. Add your team later when project pipelines scale up.</p>
+            <button class="btn btn-primary bg-whitepace-blue border-0 btn-lg px-5 py-3 fw-semibold">
+                Try Whitepace Free <i class="bi bi-arrow-right ms-2"></i>
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-whitepace-dark text-white pt-5 pb-4 border-top border-secondary border-opacity-20">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand d-flex align-items-center fw-bold fs-3 text-white mb-3" href="#" style="letter-spacing: -0.5px;">
+                        <svg class="me-2" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="32" height="32" rx="6" fill="#4F9CF9"/>
+                            <path d="M9 10H23M9 16H23M9 22H17" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                        whitepace
+                    </a>
+                    <p class="text-white-50 pe-lg-4">Whitepace provides clear, centralized options to manage structured engineering team objectives.</p>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Product</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-white-50">Overview</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Pricing</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Stories</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Resources</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-white-50">Blog</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Guides</a></li>
+                        <li><a href="#" class="text-decoration-none text-white-50">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-3">Get Started</h5>
+                    <p class="text-white-50 small">Subscribe to stay updated with monthly features.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control bg-transparent text-white border-secondary" placeholder="Email Address">
+                        <button class="btn btn-primary bg-whitepace-blue border-0 px-3">Go</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-20">
+            <div class="d-flex flex-column flex-md-row justify-content-between text-white-50 small mt-4">
+                <p class="mb-0">&copy; 2026 Whitepace Inc. All rights reserved.</p>
+                <div class="d-flex gap-3 mt-2 mt-md-0">
+                    <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
